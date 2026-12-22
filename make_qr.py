@@ -1,7 +1,7 @@
 """Rebuild pi/qr.png, the QR on the stale screen. Needs `pip install segno`."""
 import os, segno
 
-TEXT = "https://github.com/sayak-brm/pi-eink-dashboard"   # a fork can point this at its own copy
+TEXT = "https://github.com/sayak-brm/pi-eink-dashboard/blob/main/CHANGE-SCREENS.md"   # a fork can point this at its own copy
 
 here = os.path.dirname(os.path.abspath(__file__))
 qr = segno.make(TEXT, error="l", micro=False)
