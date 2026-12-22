@@ -1,0 +1,21 @@
+# Private settings and collected data
+/config.json
+/config.*.json
+!/config.example.json
+/state/
+/pi/settings.json
+data.json
+!/examples/data.json
+
+# Keys
+/keys/
+*.key
+*.pem
+*_ed25519*
+*_rsa*
+
+# Caches and previews
+__pycache__/
+*.pyc
+.venv/
+/preview/

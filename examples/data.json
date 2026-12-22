@@ -1,0 +1,136 @@
+{
+ "ts": 1805106000,
+ "waiting": {
+  "count": 3,
+  "top": [
+   "Paint colour: decide",
+   "Book the bike service"
+  ],
+  "permissions": 1
+ },
+ "weather": {
+  "temp": 21.4,
+  "humidity": 58,
+  "raining": false,
+  "source": "now: WeatherUnion, Example Town",
+  "hi": 24.1,
+  "lo": 14.8,
+  "rain": {
+   "prob": 60,
+   "at": "17:00"
+  }
+ },
+ "quota": {
+  "accounts": [
+   {
+    "off": false,
+    "plan": "Pro",
+    "label": "Acme AI 1",
+    "windows": [
+     {
+      "label": "5 h",
+      "left": 72,
+      "resets": 1805115600,
+      "pace": -19,
+      "state": null
+     },
+     {
+      "label": "week",
+      "left": 41,
+      "resets": 1805360400,
+      "pace": 2,
+      "state": null
+     },
+     {
+      "label": "week Mini",
+      "left": 88,
+      "resets": 1805360400,
+      "pace": -45,
+      "state": null
+     }
+    ]
+   },
+   {
+    "off": true,
+    "plan": "Plus",
+    "label": "Acme AI 2",
+    "windows": [
+     {
+      "label": "5 h",
+      "left": 0,
+      "resets": 1805101200,
+      "pace": null,
+      "state": "reset"
+     },
+     {
+      "label": "week",
+      "left": 63,
+      "resets": 1805522400,
+      "pace": 8,
+      "state": null
+     }
+    ]
+   },
+   {
+    "off": false,
+    "plan": "Plus",
+    "label": "Codex",
+    "windows": [
+     {
+      "label": "week",
+      "left": 35,
+      "resets": 1805284800,
+      "pace": -5,
+      "state": null
+     }
+    ]
+   },
+   {
+    "off": false,
+    "plan": "Free",
+    "label": "Copilot",
+    "windows": [
+     {
+      "label": "month",
+      "left": 54,
+      "resets": 1806537600,
+      "pace": 0,
+      "state": null
+     }
+    ]
+   },
+   {
+    "off": false,
+    "plan": "",
+    "label": "OpenRouter",
+    "windows": [
+     {
+      "label": "credits",
+      "left": 90,
+      "resets": null,
+      "pace": null,
+      "state": null
+     }
+    ]
+   }
+  ],
+  "groups": [],
+  "total": null,
+  "missing": []
+ },
+ "deadlines": [
+  {
+   "label": "Renew library card",
+   "date": "2027-03-29"
+  },
+  {
+   "label": "Example tax form",
+   "date": "2027-06-30"
+  },
+  {
+   "label": "Sample subscription",
+   "date": "2027-03-12"
+  }
+ ],
+ "alerts": []
+}

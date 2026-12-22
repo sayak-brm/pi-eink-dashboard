@@ -1,0 +1,52 @@
+{
+  "state_dir": "state",
+  "pi": {"host": "root@192.0.2.10", "key_file": "~/.ssh/example_pi_key"},
+  "display": {
+    "title": "My dashboard",
+    "utc_offset": "+00:00",
+    "tz_name": "UTC",
+    "hidden_accounts": ["OpenRouter"]
+  },
+  "waiting": {
+    "file": "examples/tasks.md",
+    "id_prefix": "T-",
+    "kinds": "[DA]",
+    "owner": "Me",
+    "exclude": "private",
+    "replace": {"bicycle": "bike"},
+    "pinned": ["T-1"],
+    "labels": {"T-1": "Paint colour: decide"}
+  },
+  "weather": {
+    "weatherunion": {"key_file": "keys/weatherunion.key", "locality_id": "ZWL000000", "name": "Example Town"},
+    "openmeteo": {"latitude": 0.0, "longitude": 0.0, "timezone": "UTC"}
+  },
+  "paseo": {"command": "paseo"},
+  "quota": {
+    "omniroute": {"url": "http://omniroute.example:20128", "key_file": "keys/omniroute.key"},
+    "paseo_usage": [
+      {"name": "paseo here", "flag_missing": false},
+      {"name": "paseo server", "host": "ssh://server.example"}
+    ],
+    "weights": {"openrouter": 0},
+    "plans": {"Example 2": "Plus"}
+  },
+  "deadlines": [
+    {"label": "Renew library card", "date": "2027-03-29"},
+    {"label": "Example tax form", "date": "2027-06-30"}
+  ],
+  "services": {
+    "checks": [
+      {"name": "NAS", "host": "nas.example", "port": 443},
+      {"name": "Printer", "host": "printer.example", "port": 631}
+    ],
+    "internet": ["1.1.1.1", "8.8.8.8"]
+  },
+  "backup": {
+    "label": "Backup",
+    "host": "server.example",
+    "unit": "example-backup",
+    "max_age_hours": 36,
+    "count_from": "2027-01-01T00:00"
+  }
+}
